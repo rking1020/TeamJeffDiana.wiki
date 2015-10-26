@@ -35,3 +35,11 @@ Analyze QVC’s data to identify new markets that include campaigns, on-air pers
 | ORDER_DATE | The date the order was placed|
 | ORDER_TIME | The time the order was placed (24-HR)|
 | TOTAL_LINE_AMT |  The total amount charged to the customer for the order line|
+
+###product_master.csv
+|Field | Definition |
+|-------|-----------|
+|PRODUCT_NBR | Identifier for a product sold by QVC |
+|PRODUCT_DESCRIPTION | The description about the product sold by QVC |
+|PRODUCT_CATEGORY | The merchandising category the product is assigned |
+|BRAND_NAME | The Brand name of the product |
