@@ -57,7 +57,7 @@ Analyze QVC’s data to identify new markets that include campaigns, on-air pers
 | HOST1 | The host that was on air during the time interval |
 | HOST2 | The host that was on air during the time interval |
 
-email_campaign.csv
+###email_campaign.csv
 | Fields | Definition |
 |---------|-----------|
 |CAMPAIGN_DATE | The date the email campaign occurred |
