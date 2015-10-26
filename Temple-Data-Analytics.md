@@ -24,3 +24,14 @@ Analyze QVC’s data to identify new markets that include campaigns, on-air pers
 |EMAIL_JANUARAY_ONLY_HOLD_IND |Indicates that the customer was withheld from emails in the month of January |
 |NEW_CUSTOMER_IND| Indicates that the customer became a customer of QVC between 01-2015 and 03-2015|
 
+order_master.csv
+|Field    |    Definition                |
+|---------|------------------------------|
+|ORDER_NBR |Identifier for an order placed by a customer|
+|ORDER_LINE_NBR | Line number for an order|
+|CUSTOMER_NBR | Identifier for a QVC customer|
+|PRODUCT_NBR | Identifier for a product sold by QVC|
+|ORDER_PLATFORM | The platform in which the customer placed the order|
+|ORDER_DATE | The date the order was placed|
+|ORDER_TIME | The time the order was placed (24-HR)|
+|TOTAL_LINE_AMT |  The total amount charged to the customer for the order line|
