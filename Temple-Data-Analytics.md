@@ -10,3 +10,19 @@ Analyze QVC’s data to identify new markets that include campaigns, on-air pers
 * How effective are QVC’s on-air broadcast and on-air personalities in driving product sales?
 * What is the impact of QVC’s social networking presence on driving product sales?
 
+
+
+
+###customer_master.csv
+####Field                                        ####Definition
+CUSTOMER_ NBR                                    Identifier for a QVC customer
+STATE                                            The state code of the customer address
+ZIP_CODE                                         The zip code of the customer address
+SHOPPER_SEGMENT_CODE                             Code that represents a grouping/classification of a
+customer
+EMAIL_HOLD_IND Indicates that the customer has never been sent
+marketing emails
+EMAIL_JANUARAY_ONLY_HOLD_IND Indicates that the customer was withheld from
+emails in the month of January
+NEW_CUSTOMER_IND Indicates that the customer became a customer of
+QVC between 01-2015 and 03-2015
