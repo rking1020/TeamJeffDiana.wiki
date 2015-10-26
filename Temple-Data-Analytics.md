@@ -43,3 +43,32 @@ Analyze QVC’s data to identify new markets that include campaigns, on-air pers
 |PRODUCT_DESCRIPTION | The description about the product sold by QVC |
 |PRODUCT_CATEGORY | The merchandising category the product is assigned |
 |BRAND_NAME | The Brand name of the product |
+
+
+
+###product_airtime.csv
+|Field | Definition|
+|---------|---------|
+| PRODUCT_NBR | Identifier for a product sold by QVC |
+| ONAIR_DATE | The date the product was on air|
+| ONAIR_START_TMS | The start time interval of the product on air |
+| ONAIR_END_TMS | The end time interval of the product on air |
+| ONAIR_MINS | The number of minutes during the time interval that the product was on air |
+| HOST1 | The host that was on air during the time interval |
+| HOST2 | The host that was on air during the time interval |
+
+email_campaign.csv
+| Fields | Definition |
+|---------|-----------|
+|CAMPAIGN_DATE | The date the email campaign occurred |
+|PRODUCT_CATEGORY | The product category for which the campaign is for. The campaign can be for a specific brand/product in the product category |
+|CAMPAIGN_SPEND | The amount in dollars that was spent on the campaign. |
+
+###Social.csv
+| Field | Definition |
+|------|------------|
+| ID | Technical key |
+|SOURCE_TYPE | The source of the social data |
+|INTERACTION_DATE | The date and time the person interacted with the social platform |
+|POST | The post/text that the person submitted to the social media platform |
+|SENTIMENT | The view or attitude that was inferred from the post. |
