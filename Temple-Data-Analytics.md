@@ -14,8 +14,10 @@ Analyze QVC’s data to identify new markets that include campaigns, on-air pers
 
 
 ###customer_master.csv
-####Field                                        ####Definition
-CUSTOMER_ NBR                                    Identifier for a QVC customer
+|Field | Definition |
+|------|------------|
+| CUSTOMER_ NBR | Identifier for a QVC customer |
+
 STATE                                            The state code of the customer address
 ZIP_CODE                                         The zip code of the customer address
 SHOPPER_SEGMENT_CODE                             Code that represents a grouping/classification of a
